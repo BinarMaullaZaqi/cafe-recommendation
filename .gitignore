@@ -1,0 +1,11 @@
+# Mengabaikan folder node_modules di dalam backend dan frontend
+backend/node_modules/
+frontend/node_modules/
+
+# Mengabaikan semua file env
+.env
+backend/.env
+frontend/.env
+
+# Mengabaikan folder hasil build frontend
+frontend/dist/
